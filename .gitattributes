@@ -1,0 +1,33 @@
+# Auto detect text files and normalize to LF
+* text=auto eol=lf
+
+# Rust
+*.rs text diff=rust
+*.toml text diff=toml
+
+# Web
+*.ts text
+*.tsx text
+*.js text
+*.jsx text
+*.css text
+*.html text
+*.json text
+*.sql text
+
+# Shell
+*.sh text
+
+# Markdown
+*.md text
+
+# Binary files (no normalization)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary

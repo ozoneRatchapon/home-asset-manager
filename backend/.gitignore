@@ -1,0 +1,26 @@
+# ============================
+# Backend (Rust/Axum) .gitignore
+# ============================
+
+# --- Rust build artifacts ---
+/target/
+debug/
+*.pdb
+
+# --- Env files (NEVER commit real secrets) ---
+.env
+.env.local
+.env.production
+
+# --- IDE ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Fly.io ---
+.fly/
